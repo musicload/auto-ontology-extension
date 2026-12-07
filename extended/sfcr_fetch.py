@@ -30,7 +30,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SFCR = HERE / "out" / "sfcr"
 # An honest client name; a site that refuses it gets no workaround here (the file is fetched by hand or left out).
-AGENT = os.environ.get("SFCR_FETCH_AGENT", "auto-ontology-extended-sfcr-fetch/1.0 (+https://github.com/musicload/auto-ontology-extended)")
+AGENT = os.environ.get("SFCR_FETCH_AGENT", "auto-ontology-extended-sfcr-fetch/1.0 (+https://github.com/musicload/auto-ontology-extension)")
 KRONE = {"DK": "DKK", "SE": "SEK", "NO": "NOK"}
 CURRENCY_OF = {"PL": "PLN", "CZ": "CZK", "HU": "HUF", "RO": "RON", "BG": "BGN"}
 
